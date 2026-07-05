@@ -1,0 +1,13 @@
+# Derleme çıktıları
+bin/
+obj/
+
+# Gizli bilgiler — ASLA commit'leme
+.env
+*.key
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
